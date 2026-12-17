@@ -1,2 +1,0 @@
-# idrischapa-quiz
-idrischapa-quiz
